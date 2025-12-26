@@ -23,9 +23,9 @@
 
 ## ① 個人の開発環境で作業を始めるその前に
 
-1. mainブランチの内容を最新状態にする : mainブランチを選択（`git switch main`）している状態で `git pull origin main (もしくは git pull)`
+1. mainブランチの内容を**最新状態**にする : mainブランチを選択（`git switch main`）している状態で `git pull origin main (もしくは git pull)`
 2. mainブランチから**新規の個人作業用のブランチ（以下、作業ブランチ）** を作成 : `git branch feature/new-branch`
-3. 作業ブランチに切り替える : `git switch feature/new-branch`
+3. 作業ブランチに**切り替える** : `git switch feature/new-branch`
 
 以下のコマンドで「新規作成＋切り替え(2と3)」がまとめて実行できます
 
