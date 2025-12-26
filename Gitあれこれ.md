@@ -65,7 +65,7 @@ git switch -c feature/new-branch
 
 ```
 git status    // 編集ファイルが存在する＋作業ブランチを選択しているか確認
-git add .     //
+git add .     // 全ファイルをステージング（特定のファイルを選ぶ場合は直接指定）
 git status    // コミットしたいファイルがステージされていることを確認
 git commit -m "コメントを入れてください"
 git push -u origin feature/new-branch
