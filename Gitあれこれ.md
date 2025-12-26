@@ -89,12 +89,18 @@ git push -u origin feature/new-branch
 ## ④ 作業内容が反映された リモートmain(`origin/main`) をローカルに落としてくる
 
 1. mainブランチに切り替え(①-1の手順)を行い、最新化をしておく
-2. マージされて不要になった作業ブランチを削除する : `git branch -d feature/new-branch`
+1. マージされて不要になった作業ブランチを削除する : `git branch -d feature/new-branch`
+1. （もし作業中のブランチ `feature/new-branch-2` があれば）作業ブランチに切り替える : `git switch feature/new-branch-2`
+1. 作業ブランチに 最新化されたmain を取り込む : `git merge main`
 
 ```
+// mainに切り替えて最新化する
 git switch main
 git pull origin main
 git branch -d feature/new-branch
+
+// 作業ブランチにmainを取り込む
+git merge main
 ```
 
 ローカルの mainブランチ にも作業内容が反映されました。  
