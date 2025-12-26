@@ -78,7 +78,7 @@ git push -u origin feature/new-branch
 これでリモート上にあるmainブランチ（origin/main）に作業内容が反映されました。  
 この時点で（必要であれば）メンバーへ周知しましょう。
 
-## ④ 作業内容が反映された リモートのmain(`origin/main`) をローカルに落としてくる
+## ④ 作業内容が反映された リモートmain(`origin/main`) をローカルに落としてくる
 
 1. mainブランチに切り替え(①-1の手順)を行い、最新化をしておく
 2. マージされて不要になった作業ブランチを削除する : `git branch -d feature/new-branch`
