@@ -100,6 +100,7 @@ git pull origin main
 git branch -d feature/new-branch
 
 // 作業ブランチにmainを取り込む
+git switch feature/new-branch-2
 git merge main
 ```
 
