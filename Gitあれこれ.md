@@ -97,6 +97,8 @@ git push -u origin feature/new-branch
 // mainに切り替えて最新化する
 git switch main
 git pull origin main
+
+// 取り込み終わった作業ブランチを削除
 git branch -d feature/new-branch
 
 // 作業ブランチにmainを取り込む
