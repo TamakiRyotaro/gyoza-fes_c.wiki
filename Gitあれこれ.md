@@ -179,11 +179,36 @@ git revert <コミットのハッシュ値>
 ```
 特定のコミットで変更になった内容を消すように追加でコミットを作ってくれます。  
 
-**※ハッシュ値: コミットを識別するためのID**  
+#### **※ハッシュ値: コミットを識別するためのID**  
 git log や Github で確認できます。  
 48文字の長いバージョンと7文字の短縮バージョンがあり、基本的でどちらを使ってもOK  
 
----
+例）ハッシュ値: 11700d671ef5dc569f47c11b44cc4e0e73daa8d6
+- **`git log` で探したい場合**
+  - コマンド実行後、該当コミットの `commit xxxxxxxx~` の部分
+```
+$ git log
+commit 11700d671ef5dc569f47c11b44cc4e0e73daa8d6 (HEAD -> feature/add-news-css-2, origin/feature/add-news-css-2)
+Author: nagata-t <nagata.takahisa19@gmail.com>
+Date:   Mon Jan 12 03:13:15 2026 +0900
+
+    コメント追加
+```
+
+- **PRで探したい場合**
+  - 該当コミットのURLにアクセスして確認（PushしてPRを作っている前提。作る前でも確認はできるけど今回は省略）  
+1. 確認したいコミットを含むPRにアクセス  
+  例）https://github.com/TamakiRyotaro/gyoza-fes_c/pull/88  
+1. タイトル一覧の下にある Commits タブをクリック  
+  以下の様なURLに遷移します。  
+  例）https://github.com/TamakiRyotaro/gyoza-fes_c/pull/88/commits  
+1. 該当コミットを選択  
+  IDを確認したいコミットをクリックして遷移  
+  例）[コメント追加](https://github.com/TamakiRyotaro/gyoza-fes_c/pull/88/commits/11700d671ef5dc569f47c11b44cc4e0e73daa8d6) に遷移されます  
+1. コミットのページ内に `commit 11700d671ef5dc569f47c11b44cc4e0e73daa8d6` という表示があるのでそれがIDになります  
+  
+PR経由無くても、ブランチを切り替えてコミット一覧から確認する等他の方法はありますが、  
+ひとまずプッシュ済み、PR作成済みであれば上記方法で簡単に確認できます。
 
 # FAQ
 ## リモートにあるブランチをローカル環境へ落としたい
