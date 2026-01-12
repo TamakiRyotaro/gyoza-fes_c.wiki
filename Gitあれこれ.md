@@ -101,7 +101,7 @@ git pull origin main
 // 取り込み終わった作業ブランチを削除
 git branch -d feature/new-branch
 
-// 作業ブランチにmainを取り込む
+// 作業ブランチにmainを取り込む（途中の作業ブランチがあった場合。無ければ気にしなくてOK）
 git switch feature/new-branch-2
 git merge main
 ```
