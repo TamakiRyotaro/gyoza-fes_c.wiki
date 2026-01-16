@@ -291,7 +291,7 @@ Gitえもん「しかたないなぁGiた君。基本的にcommitは消すんじ
 
 出てこない場合は以下の手順でPRを作成してください。  
 - 画面上部の `Pull Request` → `New pull request` をクリック
-- base は mainのまま、compare を <マージしたい作業ブランチ> に変更
+- base は mainのまま、compare を `<マージしたい作業ブランチ>` に変更
 - 画面下に出ている内容が想定通りであれは、 `Create pull request` をクリック
 
 あとは通常通り「タイトル」「説明」を追加してください。
