@@ -265,6 +265,8 @@ Gitえもん「しかたないなぁGiた君。じゃあ switch で落として�
 2. `git branch -r` でリモートに落としたいブランチがあるか確認できます（しなくてもOK）
 3. `git switch -c feature/new-branch origin/feature/new-branch` でリモートブランチと同じ名前のローカルブランチを作成＋切り替え
 
+もしくは `git switch -t origin/feature/new-branch` でもローカルに同じブランチ名を作成（＋追跡させている）状態にできます。
+
 ## コミットした内容を消したい
 Giた君「Gitえも～ん！commitする内容間違っちゃったよ〜！」  
 Gitえもん「しかたないなぁGiた君。基本的にcommitは消すんじゃなくて上書きするんだよ。そっちの方が安全なんだ」
