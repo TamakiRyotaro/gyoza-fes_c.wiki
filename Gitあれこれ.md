@@ -263,7 +263,7 @@ Gitえもん「しかたないなぁGiた君。じゃあ switch で落として�
 
 1. `git fetch origin` で最新のリモートの内容を取得する（念のためしておきましょう）
 2. `git branch -r` でリモートに落としたいブランチがあるか確認できます（しなくてもOK）
-3. `git switch -c feature/new-branch --track origin/feature/new-branch` でリモートブランチと同じ名前のローカルブランチを作成＋切り替え
+3. `git switch -c feature/new-branch origin/feature/new-branch` でリモートブランチと同じ名前のローカルブランチを作成＋切り替え
 
 ## コミットした内容を消したい
 Giた君「Gitえも～ん！commitする内容間違っちゃったよ〜！」  
